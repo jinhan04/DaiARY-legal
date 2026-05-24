@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DaiARY — 개인정보 처리방침</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", "Apple SD Gothic Neo", sans-serif;
+    background: #F7F2E8;
+    color: #2B2B2B;
+    line-height: 1.65;
+    padding: 0 16px;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 32px 0 80px; }
+  header {
+    display: flex; justify-content: space-between; align-items: center;
+    padding-bottom: 18px; border-bottom: 1px solid #EFE7D5;
+    margin-bottom: 28px;
+  }
+  .back { color: #FF6B4A; text-decoration: none; font-weight: 600; font-size: 14px; }
+  h1 { font-size: 22px; font-weight: 800; letter-spacing: -0.5px; }
+  .updated { font-size: 12px; color: #B8AC93; margin-bottom: 28px; }
+  h2 {
+    font-size: 17px; font-weight: 700; color: #2B2B2B;
+    margin-top: 32px; margin-bottom: 10px;
+  }
+  p, ul { font-size: 15px; color: #5C5040; }
+  ul { padding-left: 22px; }
+  ul li { margin: 4px 0; }
+  a { color: #FF6B4A; }
+  footer {
+    margin-top: 56px; padding-top: 24px; border-top: 1px solid #EFE7D5;
+    font-size: 12px; color: #B8AC93; text-align: center;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="back" href="./index.html">← 뒤로</a>
+    <h1>개인정보 처리방침</h1>
+    <span style="width:48px"></span>
+  </header>
+
+  <p class="updated">최종 업데이트: 2026년 5월 24일</p>
+
+  <h2>1. 수집하는 개인정보</h2>
+  <p>DaiARY는 서비스 제공을 위해 아래 정보를 수집합니다.</p>
+  <ul>
+    <li>계정 정보: 이메일 주소, 소셜 로그인 식별자(카카오), 닉네임, 프로필 사진(선택)</li>
+    <li>일기 데이터: 사용자가 직접 작성하거나 AI와의 대화를 통해 생성된 일기 내용</li>
+    <li>음성 데이터: 실시간 AI 통화 중 마이크를 통해 수집되는 음성 (통화 종료 즉시 삭제됨)</li>
+    <li>사진 데이터: 사용자가 일기에 첨부한 사진 (Supabase Storage에 저장)</li>
+    <li>위치 정보: 날씨 기록을 위한 대략적인 위치 (도시 단위, 선택 사항)</li>
+    <li>기기 정보: OS 버전, 앱 버전 (오류 분석 목적)</li>
+  </ul>
+
+  <h2>2. 개인정보 이용 목적</h2>
+  <p>수집된 정보는 아래 목적으로만 사용됩니다.</p>
+  <ul>
+    <li>AI와의 대화 및 일기 자동 생성 서비스 제공</li>
+    <li>계정 인증 및 보안 유지</li>
+    <li>구독 서비스 관리 및 결제 처리</li>
+    <li>서비스 개선 및 오류 수정</li>
+    <li>법령상 의무 이행</li>
+  </ul>
+
+  <h2>3. 개인정보 보관 및 삭제</h2>
+  <ul>
+    <li>일기 및 계정 정보: 회원 탈퇴 요청 즉시 삭제</li>
+    <li>음성 데이터: 통화 종료 즉시 서버에서 삭제되며 저장되지 않음</li>
+    <li>사진 데이터: 사용자가 해당 일기를 삭제할 때 함께 삭제</li>
+    <li>비활성 계정: 마지막 로그인으로부터 2년 경과 시 자동 삭제</li>
+  </ul>
+
+  <h2>4. 제3자 제공</h2>
+  <p>DaiARY는 아래 외부 서비스와 연동하며, 각 서비스의 개인정보처리방침을 준수합니다.</p>
+  <ul>
+    <li><strong>OpenAI</strong> — AI 대화 및 일기 생성 (대화 내용 처리)</li>
+    <li><strong>Supabase</strong> — 데이터베이스, 인증, 파일 저장</li>
+    <li><strong>카카오</strong> — 소셜 로그인 (이메일, 닉네임, 프로필 사진)</li>
+    <li><strong>Google AdMob</strong> — 광고 표시 (무료 플랜 사용자에 한함)</li>
+    <li><strong>Railway</strong> — 릴레이 서버 호스팅 (음성 토큰 발급)</li>
+    <li><strong>Google Play / App Store</strong> — 구독 결제</li>
+  </ul>
+  <p>위 경우를 제외하고 사용자 동의 없이 제3자에게 개인정보를 제공하지 않습니다.</p>
+
+  <h2>5. 사용자의 권리</h2>
+  <p>사용자는 언제든지 아래 권리를 행사할 수 있습니다.</p>
+  <ul>
+    <li>개인정보 열람 요청</li>
+    <li>개인정보 수정 (앱 내 설정에서 직접 변경 가능)</li>
+    <li>계정 및 모든 데이터 삭제 요청</li>
+    <li>개인정보 처리 동의 철회</li>
+  </ul>
+  <p>요청은 <a href="mailto:jinhan0418@gmail.com">jinhan0418@gmail.com</a>으로 문의해 주세요. 영업일 기준 7일 이내에 처리됩니다.</p>
+
+  <h2>6. 보안</h2>
+  <p>모든 데이터는 HTTPS로 암호화되어 전송되며, Supabase의 Row Level Security(RLS)를 통해 본인 데이터에만 접근할 수 있도록 보호됩니다. OpenAI API 키 등 민감 정보는 서버 환경변수에만 보관되며 클라이언트(앱)에는 노출되지 않습니다.</p>
+
+  <h2>7. 미성년자 보호</h2>
+  <p>본 서비스는 만 14세 이상 이용자를 대상으로 합니다. 만 14세 미만 아동의 회원가입은 제한되며, 보호자의 동의 없이 만 14세 미만 아동의 개인정보를 수집하지 않습니다.</p>
+
+  <h2>8. 정책 변경</h2>
+  <p>본 처리방침이 변경되는 경우 앱 내 공지 및 이메일로 사전 안내합니다. 변경 사항이 사용자에게 불리한 경우 최소 7일 이전에 안내합니다.</p>
+
+  <h2>9. 개인정보 보호 책임자</h2>
+  <ul>
+    <li>이름: 임진한</li>
+    <li>이메일: <a href="mailto:jinhan0418@gmail.com">jinhan0418@gmail.com</a></li>
+  </ul>
+
+  <footer>
+    © 2026 DaiARY. All rights reserved.
+  </footer>
+</div>
+</body>
+</html>
