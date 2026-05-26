@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DaiARY — 계정 및 데이터 삭제 요청</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", "Apple SD Gothic Neo", sans-serif;
+    background: #F7F2E8;
+    color: #2B2B2B;
+    line-height: 1.65;
+    padding: 0 16px;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 32px 0 80px; }
+  header {
+    display: flex; justify-content: space-between; align-items: center;
+    padding-bottom: 18px; border-bottom: 1px solid #EFE7D5;
+    margin-bottom: 28px;
+  }
+  .back { color: #FF6B4A; text-decoration: none; font-weight: 600; font-size: 14px; }
+  h1 { font-size: 22px; font-weight: 800; letter-spacing: -0.5px; }
+  h2 {
+    font-size: 17px; font-weight: 700; color: #2B2B2B;
+    margin-top: 32px; margin-bottom: 10px;
+  }
+  p, ul, li { font-size: 15px; color: #5C5040; }
+  ul { padding-left: 22px; }
+  ul li { margin: 6px 0; }
+  a { color: #FF6B4A; }
+  strong { color: #2B2B2B; }
+  .highlight {
+    background: #FFF8EE; padding: 16px 20px; border-radius: 12px;
+    border-left: 4px solid #FF6B4A; margin: 16px 0;
+  }
+  .step {
+    background: #fff; padding: 16px 20px; border-radius: 12px;
+    margin: 10px 0; border: 1px solid #EFE7D5;
+  }
+  .step-num {
+    display: inline-block; width: 24px; height: 24px; border-radius: 12px;
+    background: #FF6B4A; color: #fff; text-align: center;
+    line-height: 24px; font-weight: 800; font-size: 13px; margin-right: 8px;
+  }
+  footer {
+    margin-top: 56px; padding-top: 24px; border-top: 1px solid #EFE7D5;
+    font-size: 12px; color: #B8AC93; text-align: center;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="back" href="./index.html">← 뒤로</a>
+    <h1>계정 및 데이터 삭제 요청</h1>
+    <span style="width:48px"></span>
+  </header>
+
+  <p>DaiARY는 사용자가 본인 계정과 관련된 모든 데이터의 삭제를 언제든 요청할 수 있도록 안내합니다.</p>
+
+  <h2>삭제 요청 방법</h2>
+
+  <div class="step">
+    <span class="step-num">1</span>
+    <strong>이메일 작성</strong>
+    <p style="margin-top:8px">아래 이메일 주소로 <strong>계정 삭제 요청</strong>이라는 제목으로 메일을 보내주세요.</p>
+    <p style="margin-top:8px;font-size:18px;font-weight:700;color:#FF6B4A;">
+      <a href="mailto:jinhan0418@gmail.com?subject=DaiARY%20계정%20삭제%20요청">jinhan0418@gmail.com</a>
+    </p>
+  </div>
+
+  <div class="step">
+    <span class="step-num">2</span>
+    <strong>본문에 다음 정보 포함</strong>
+    <ul style="margin-top:8px">
+      <li>가입 시 사용한 이메일 주소</li>
+      <li>가입 방식 (카카오 로그인 / 이메일)</li>
+      <li>삭제 사유 (선택)</li>
+    </ul>
+  </div>
+
+  <div class="step">
+    <span class="step-num">3</span>
+    <strong>처리 기간</strong>
+    <p style="margin-top:8px"><strong>영업일 기준 7일 이내</strong> 본인 확인 후 모든 데이터가 영구 삭제됩니다.</p>
+  </div>
+
+  <h2>삭제되는 데이터</h2>
+  <ul>
+    <li>계정 정보 (이메일, 이름, 프로필 사진)</li>
+    <li>작성한 모든 일기 (본문, 사진, 무드, 날짜)</li>
+    <li>커스텀 AI 페르소나</li>
+    <li>구독 정보 (단, 결제 내역은 Google Play / App Store 정책상 별도 보관)</li>
+    <li>연속 작성 기록, 통화 사용 시간 등 모든 사용 기록</li>
+  </ul>
+
+  <h2>일부 데이터만 삭제하고 싶다면</h2>
+  <p>특정 일기만 삭제하고 싶으면 앱 내에서 직접 가능합니다.</p>
+  <ul>
+    <li>일기 보기 → 우하단 🗑️ <strong>삭제</strong> 버튼</li>
+  </ul>
+  <p style="margin-top:12px">일부 카테고리(예: 사진만 삭제)는 위 이메일로 별도 요청 가능합니다.</p>
+
+  <div class="highlight">
+    ⚠️ <strong>삭제는 되돌릴 수 없습니다.</strong> 일기와 추억은 다시 복구되지 않으니 신중하게 결정해주세요.
+    탈퇴 전 일기를 PDF로 내보내고 싶다면 PREMIUM 구독자는 앱 내에서 PDF 내보내기 기능을 사용할 수 있습니다.
+  </div>
+
+  <h2>비활성 계정 자동 삭제</h2>
+  <p>마지막 로그인으로부터 <strong>2년이 경과한 비활성 계정</strong>은 별도 요청 없이 자동으로 삭제됩니다.</p>
+
+  <h2>문의</h2>
+  <p>삭제 절차에 관한 추가 문의는 <a href="mailto:jinhan0418@gmail.com">jinhan0418@gmail.com</a>으로 연락해 주세요.</p>
+
+  <footer>
+    © 2026 DaiARY. All rights reserved.
+  </footer>
+</div>
+</body>
+</html>
